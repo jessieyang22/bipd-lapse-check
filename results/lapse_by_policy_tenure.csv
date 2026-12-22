@@ -1,0 +1,5 @@
+tenure_b,lapses,back_within_30d_pct,never_back_pct,revoked_180d_pct
+330-400 days (renewal),12575,25.6,64.6,74.1
+90-329 days,39404,9.7,78.9,80.0
+over 400 days,25643,6.1,85.3,73.5
+under 90 days,19842,16.6,68.3,77.2

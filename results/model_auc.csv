@@ -1,0 +1,5 @@
+features,auc,top_decile_rate_pct,top_decile_lift
+size_and_age,0.695,37.0,2.29
+plus_inspections,0.732,41.4,2.57
+plus_insurance_history,0.726,42.5,2.63
+all,0.76,45.5,2.82
